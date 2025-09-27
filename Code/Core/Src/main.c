@@ -98,12 +98,12 @@ int main(void)
 	  counter--;
 	  if (counter <= 0) {
 		  if (state == 0) {
-		       HAL_GPIO_WritePin(RED_LED_GPIO_Port, RED_LED_Pin, GPIO_PIN_RESET);   // tắt đỏ
+		       HAL_GPIO_WritePin(RED_LED_GPIO_Port, RED_LED_Pin, GPIO_PIN_RESET);   // tắt đ�?
 		       HAL_GPIO_WritePin(YELLOW_LED_GPIO_Port, YELLOW_LED_Pin, GPIO_PIN_SET); // bật vàng
 		       state = 1;
 		  }
 		  else {
-		       HAL_GPIO_WritePin(RED_LED_GPIO_Port, RED_LED_Pin, GPIO_PIN_SET);     // bật đỏ
+		       HAL_GPIO_WritePin(RED_LED_GPIO_Port, RED_LED_Pin, GPIO_PIN_SET);     // bật đ�?
 		       HAL_GPIO_WritePin(YELLOW_LED_GPIO_Port, YELLOW_LED_Pin, GPIO_PIN_RESET); // tắt vàng
 		       state = 0;
 		  }
